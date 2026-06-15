@@ -1,0 +1,3 @@
+interface:
+  display_name: "Metagenome Evidence Interpreter"
+  short_description: "Interpret microbiome differential taxa with bilingual evidence tables."
